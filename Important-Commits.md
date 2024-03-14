@@ -9,6 +9,9 @@
 - This files is used as a warpepr and is supposed to be used just for layout of th page - separation of concerns
 - Each application needs at least 1 layotu file in the root of the project.
 
+### `ìcon.png`
+- When there is an icon file in the page folder that will be used as the favicon.
+
 ## File-system based routing
 
 * [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
