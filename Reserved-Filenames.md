@@ -9,8 +9,14 @@
 * [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
 
 ### `layout.tsx` 
-- This files is used as a warpepr and is supposed to be used just for layout of th page - separation of concerns
-- Each application needs at least 1 layotu file in the root of the project.
+- This files is used as a warpepr and is supposed to be used just for layout of th page - separation of concerns.
+- Each application needs at least 1 layout file in the root of the project.
+- The root `layout.tsx` will wrap the main app component and all other nested components and other `layout.tsx`layout-files for the nested pages.
+- This is why the `<html />` tags go in the top-level layout, it will be used on all the pages.
+- The layouts of sub-route (pages) will be applicable only to that route and it's nested routes (pages). So for these all the layouts in the direct parent-tree all the up to the main `layout.tsx` will be used.
+
+The reason this works this way is because each Layout file is a wrapper component, that uses the `children` prop to inject the contents of it's related page component into the layout. 
+The page in turn includes all it's components, of which one is the `App` component, which in turn will include any other pages (and thrier layouts) based on the current route.
 
 ### `ìcon.png`
 - When there is an icon file in the roor `app` folder that will be used as the favicon.
