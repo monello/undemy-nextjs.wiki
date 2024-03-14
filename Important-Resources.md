@@ -7,3 +7,6 @@ For the course project the `app` folder will be used only for routing components
 * NextJS has a feature where you can refer to the root of your project (when you do imports in your source files) using the `@` symbol.
 * So `import Header from '@/components/Header` wil import the default export from a components file located at: `/components/Header.tsx`
 * This is configured in the `tsconfig.json` -> "compilerOptions" > "paths" 
+
+# Dynamic Routing
+* https://nextjs.org/docs/app/building-your-application/routing/dynamic-routes
