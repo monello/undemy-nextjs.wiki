@@ -5,6 +5,9 @@
 - The layout file in the top-most folder will apply to all the paths nested under it, unless one of theose have their own `layout.tsx`file
 - The top-most layout file most render an `<html></html>` set of tags to set up the main layout of the app/website.
 
+#### Example commits
+* [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
+
 ### `layout.tsx` 
 - This files is used as a warpepr and is supposed to be used just for layout of th page - separation of concerns
 - Each application needs at least 1 layotu file in the root of the project.
