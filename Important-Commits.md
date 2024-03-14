@@ -1,8 +1,11 @@
 ## File-system based routing
 * [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
+* [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
 
 ## Dynamic Routing, Slugs and Routing Parameters
 * [Dynamic routing](https://github.com/monello/undemy-nextjs/commit/988182d6ac4239ff2eb5da547f0411e0a5b8c841)
+* [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
 
 ## Navigation
 * [Using the `<Link />` component](https://github.com/monello/undemy-nextjs/commit/1e81a5102bf67e4d2a96cb3f87e7fdf2fd0a247b)
+* [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
