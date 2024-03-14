@@ -18,6 +18,10 @@
 The reason this works this way is because each Layout file is a wrapper component, that uses the `children` prop to inject the contents of it's related page component into the layout. 
 The page in turn includes all it's components, of which one is the `App` component, which in turn will include any other pages (and thrier layouts) based on the current route.
 
+This example commit, shows that the "Meals Layout" test that is part of the `/meals` route only shows on the `meals` page and all it's sub-pages, but not on the `home` page or the `community` page. The main `layout` that takes care of the waved background image is visible on all the pages...
+
+### Example commit
+
 ### `ìcon.png`
 - When there is an icon file in the roor `app` folder that will be used as the favicon.
 
