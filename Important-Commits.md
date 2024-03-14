@@ -10,7 +10,7 @@
 - Each application needs at least 1 layotu file in the root of the project.
 
 ### `ìcon.png`
-- When there is an icon file in the page folder that will be used as the favicon.
+- When there is an icon file in the roor `app` folder that will be used as the favicon.
 
 ## File-system based routing
 
