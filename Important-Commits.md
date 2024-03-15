@@ -1,5 +1,6 @@
 ## Optimized images
 * [Loading optimized images using the nextjs image component](https://github.com/monello/undemy-nextjs/commit/233ca281f8f1c2c49386956b3bdf92ef0409c602)
+* Resource: https://nextjs.org/docs/pages/api-reference/components/image#priority
 
 ## Styling projects
 * [Styling using css modules](https://github.com/monello/undemy-nextjs/commit/bda06036433992f2b500cefce0b8c77ba1b38388)
