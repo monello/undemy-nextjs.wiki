@@ -1,9 +1,9 @@
 # NextJs Components
 ### Image
-https://nextjs.org/docs/pages/api-reference/components/image
+* https://nextjs.org/docs/pages/api-reference/components/image
 
 ### Link
-https://nextjs.org/docs/pages/api-reference/components/link
+* https://nextjs.org/docs/pages/api-reference/components/link
 
 # Organizing your application folders
 * [Project Organization Strategies](https://nextjs.org/docs/app/building-your-application/routing/colocation#project-organization-strategies)
