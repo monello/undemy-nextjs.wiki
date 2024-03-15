@@ -3,6 +3,9 @@
 
 For the course project the `app` folder will be used only for routing components, so the general Reacat components will be located in a `components` folder on the project root
 
+Example Commit:
+* [Adding components outside the app folder](https://github.com/monello/undemy-nextjs/commit/7647366ec4cd4103e4fd2bb800c836d9cadc56ee)
+
 # Folder/Path Alliasing
 * NextJS has a feature where you can refer to the root of your project (when you do imports in your source files) using the `@` symbol.
 * So `import Header from '@/components/Header` wil import the default export from a components file located at: `/components/Header.tsx`
