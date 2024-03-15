@@ -1,3 +1,6 @@
+## Styling projects
+* [Styling using css modules](https://github.com/monello/undemy-nextjs/commit/bda06036433992f2b500cefce0b8c77ba1b38388)
+
 ## File-system based routing
 * [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
 * [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
