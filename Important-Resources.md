@@ -1,8 +1,8 @@
 # NextJs Components
-## Image
+### Image
 https://nextjs.org/docs/pages/api-reference/components/image
 
-## Link
+### Link
 https://nextjs.org/docs/pages/api-reference/components/link
 
 # Organizing your application folders
