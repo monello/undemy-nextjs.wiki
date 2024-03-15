@@ -1,5 +1,6 @@
 ## React Server Rendered components vs Client Component
 * [React server-components vs client-components](https://github.com/monello/undemy-nextjs/commit/0e4f1bb0a57abb226f699e2590a4a0d575248012)
+* [Use client components efficiently - lowest possible components only](https://github.com/monello/undemy-nextjs/commit/efb19055166a57e7f5df734efe1230c8044e0d37)
 
 ## Optimized images
 * [Loading optimized images using the nextjs image component](https://github.com/monello/undemy-nextjs/commit/233ca281f8f1c2c49386956b3bdf92ef0409c602)
