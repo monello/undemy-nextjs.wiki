@@ -19,3 +19,4 @@
 * [Setting up an SQLite database](https://github.com/monello/undemy-nextjs/commit/582598d15fbf851349db6be7e298377d531a897d)
 * [Make initdb more TypeScript ready](https://github.com/monello/undemy-nextjs/commit/67dc1f019b619674f65ee478fb7901606ed13f7c)
 * [Initialize database and prepare sql query](https://github.com/monello/undemy-nextjs/commit/69c570c06274dd122b655157bb7d36926e375435)
+* [Query for a specific record](https://github.com/monello/undemy-nextjs/commit/7913dd07f9daabfa6a442db0e7bbf2b20098101a)
