@@ -1,4 +1,4 @@
-# Reserved Filenames
+# My Notes
 ## `page.tsx` 
 - When this file is inside a folder it signifies to NextJs that this folder represents a route.
 - You can have nested paths by craeting nested folders, as long as each path contains a `page.tsx`
