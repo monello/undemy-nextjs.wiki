@@ -6,6 +6,7 @@
 
 Example commits
 - [demonstrating an error.tsx component- granular approach](https://github.com/monello/undemy-nextjs/commit/a3c8121a7719ca6c3ae61b804a2e1bffb59e9a56) 
+- [with error param and some TS typing](https://github.com/monello/undemy-nextjs/commit/66fce19bd355f8fdd528ba2921311d3acb0d290c)
 
 ## `loading.tsx`
 - This page is automatically used if a page is loading data asynchronously
