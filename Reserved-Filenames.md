@@ -1,14 +1,14 @@
-## Reserved Filenames
-### `page.tsx` 
+# Reserved Filenames
+## `page.tsx` 
 - When this file is inside a folder it signifies to NextJs that this folder represents a route.
 - You can have nested paths by craeting nested folders, as long as each path contains a `page.tsx`
 - The layout file in the top-most folder will apply to all the paths nested under it, unless one of theose have their own `layout.tsx`file
 - The top-most layout file most render an `<html></html>` set of tags to set up the main layout of the app/website.
 
-#### Example commits
+## Example commits
 * [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
 
-### `layout.tsx` 
+## `layout.tsx` 
 - This files is used as a warpepr and is supposed to be used just for layout of th page - separation of concerns.
 - Each application needs at least 1 layout file in the root of the project.
 - The root `layout.tsx` will wrap the main app component and all other nested components and other `layout.tsx`layout-files for the nested pages.
@@ -20,9 +20,9 @@ The page in turn includes all it's components, of which one is the `App` compone
 
 This example commit, shows that the "Meals Layout" test that is part of the `/meals` route only shows on the `meals` page and all it's sub-pages, but not on the `home` page or the `community` page. The main `layout` that takes care of the waved background image is visible on all the pages...
 
-### Example commit
+## Example commit
 
-### `ìcon.png`
+## `ìcon.png`
 - When there is an icon file in the roor `app` folder that will be used as the favicon.
 
 # From the course Resources
