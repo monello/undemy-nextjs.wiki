@@ -1,3 +1,7 @@
+NextJS Documentation
+* https://nextjs.org/docs
+* https://nextjs.org/blog/new-documentation
+
 # Organizing your application folders
 * [Project Organization Strategies](https://nextjs.org/docs/app/building-your-application/routing/colocation#project-organization-strategies)
 
