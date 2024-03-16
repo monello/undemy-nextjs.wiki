@@ -1,0 +1,19 @@
+# SQLLite
+
+(from the GitHub page)
+
+> The fastest and simplest library for SQLite3 in Node.js.
+> 
+> Full transaction support
+> High performance, efficiency, and safety
+> Easy-to-use synchronous API (better concurrency than an asynchronous API... yes, you read that correctly)
+> Support for user-defined functions, aggregates, virtual tables, and extensions
+64-bit integers (invisible until you need them)
+> Worker thread support (for large/slow queries)
+
+## Resources
+* https://github.com/WiseLibs/better-sqlite3
+* https://github.com/WiseLibs/better-sqlite3/blob/master/docs/api.md
+
+## Important commits
+* [Setting up an SQLite database](https://github.com/monello/undemy-nextjs/commit/582598d15fbf851349db6be7e298377d531a897d)
