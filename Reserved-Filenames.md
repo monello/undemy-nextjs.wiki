@@ -1,5 +1,12 @@
 # My Notes
 
+## `error.tsx`
+- This page will automatically load when there was an error in the page where this `error.tsx` is located.
+- When the page is located on the root page it will catch all errors in the app, this will however cover the enrite page, the granulare approach (as in the example commit below) will be more useful as only the part of the page that has the error will be covered by the error.
+
+Example commits
+- [demonstrating an error.tsx component- granular approach](https://github.com/monello/undemy-nextjs/commit/a3c8121a7719ca6c3ae61b804a2e1bffb59e9a56) 
+
 ## `loading.tsx`
 - This page is automatically used if a page is loading data asynchronously
 
