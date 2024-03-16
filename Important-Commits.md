@@ -5,6 +5,7 @@
 ## Optimized images
 * [Loading optimized images using the nextjs image component](https://github.com/monello/undemy-nextjs/commit/233ca281f8f1c2c49386956b3bdf92ef0409c602)
 * Resource: https://nextjs.org/docs/pages/api-reference/components/image#priority
+* [Rendering images of unknown dimensions](https://github.com/monello/undemy-nextjs/commit/d575ed6f60fe066eb390a10f130a8b265053525a)
 
 ## Styling projects
 * [Styling using css modules](https://github.com/monello/undemy-nextjs/commit/bda06036433992f2b500cefce0b8c77ba1b38388)
@@ -16,6 +17,7 @@
 ## Dynamic Routing, Slugs and Routing Parameters
 * [Dynamic routing](https://github.com/monello/undemy-nextjs/commit/988182d6ac4239ff2eb5da547f0411e0a5b8c841)
 * [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
+* [Adding dynamic meal pages](https://github.com/monello/undemy-nextjs/commit/d575ed6f60fe066eb390a10f130a8b265053525a)
 
 ## Navigation
 * [Using the `<Link />` component](https://github.com/monello/undemy-nextjs/commit/1e81a5102bf67e4d2a96cb3f87e7fdf2fd0a247b)
