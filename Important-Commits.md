@@ -1,4 +1,4 @@
-# SQLite
+# Database &amp; SQLite
 
 * [Setting up an SQLite database](https://github.com/monello/undemy-nextjs/commit/582598d15fbf851349db6be7e298377d531a897d)
 * [Make initdb more typescript ready](https://github.com/monello/undemy-nextjs/commit/67dc1f019b619674f65ee478fb7901606ed13f7c)
