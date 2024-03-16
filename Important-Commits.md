@@ -1,3 +1,8 @@
+# SQLite
+
+* [Setting up an SQLite database](https://github.com/monello/undemy-nextjs/commit/582598d15fbf851349db6be7e298377d531a897d)
+* [Make initdb more typescript ready](https://github.com/monello/undemy-nextjs/commit/67dc1f019b619674f65ee478fb7901606ed13f7c)
+
 # React Server Rendered components vs Client Component
 * [React server-components vs client-components](https://github.com/monello/undemy-nextjs/commit/0e4f1bb0a57abb226f699e2590a4a0d575248012)
 * [Use client components efficiently - lowest possible components only](https://github.com/monello/undemy-nextjs/commit/efb19055166a57e7f5df734efe1230c8044e0d37)
