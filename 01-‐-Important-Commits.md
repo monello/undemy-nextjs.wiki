@@ -1,3 +1,6 @@
+# 404 Not found pages
+* [adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
+
 # Error pages
 * [Demonstrating an error.tsx component - granular page](https://github.com/monello/undemy-nextjs/commit/a3c8121a7719ca6c3ae61b804a2e1bffb59e9a56)
 * [with error param and some TS typing](https://github.com/monello/undemy-nextjs/commit/66fce19bd355f8fdd528ba2921311d3acb0d290c)
