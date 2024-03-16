@@ -1,4 +1,5 @@
 # NextJS Documentation
+* https://nextjs.org/
 * https://nextjs.org/docs
 * https://nextjs.org/blog/new-documentation
 
