@@ -1,4 +1,11 @@
 # My Notes
+
+## `loading.tsx`
+- This page is automatically used if a page is loading data asynchronously
+
+Example commits
+* [adding a loading page](https://github.com/monello/undemy-nextjs/commit/b39f7779ee412d987bd2015334e1dac61c85376f)
+
 ## `page.tsx` 
 - When this file is inside a folder it signifies to NextJs that this folder represents a route.
 - You can have nested paths by craeting nested folders, as long as each path contains a `page.tsx`
