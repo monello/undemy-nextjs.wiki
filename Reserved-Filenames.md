@@ -25,7 +25,7 @@ This example commit, shows that the "Meals Layout" test that is part of the `/me
 ## `ìcon.png`
 - When there is an icon file in the roor `app` folder that will be used as the favicon.
 
-# From the course Resources
+# Course lecturer notes
 
 ## Reserved Filenames
 As you already learned, there are some reserved filenames when working with NextJS.
