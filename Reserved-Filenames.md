@@ -7,6 +7,7 @@
 
 Example commits
 * [adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
+* [adding a granular not-found page for slug-page - meal-details](https://github.com/monello/undemy-nextjs/commit/3c7d973481051e02a32fa6d4a7b2d4a9e97b79ab)
 
 ## `error.tsx`
 - This page will automatically load when there was an error in the page where this `error.tsx` is located.
