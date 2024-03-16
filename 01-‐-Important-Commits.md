@@ -1,5 +1,6 @@
 # Loading pages
 * [Adding a loading page](https://github.com/monello/undemy-nextjs/commit/b39f7779ee412d987bd2015334e1dac61c85376f)
+* [Using `<Suspense/>` and streamed responses for granular loading state management](https://github.com/monello/undemy-nextjs/commit/e6a583c4ae80d7f4a4ea79948525591d4bc67141)
 
 # Database &amp; SQLite
 
