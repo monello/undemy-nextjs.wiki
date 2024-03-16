@@ -1,3 +1,6 @@
+# Loading pages
+* [Adding a loading page](https://github.com/monello/undemy-nextjs/commit/b39f7779ee412d987bd2015334e1dac61c85376f)
+
 # Database &amp; SQLite
 
 * [Setting up an SQLite database](https://github.com/monello/undemy-nextjs/commit/582598d15fbf851349db6be7e298377d531a897d)
