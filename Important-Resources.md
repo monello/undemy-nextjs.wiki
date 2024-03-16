@@ -1,4 +1,4 @@
-NextJS Documentation
+# NextJS Documentation
 * https://nextjs.org/docs
 * https://nextjs.org/blog/new-documentation
 
