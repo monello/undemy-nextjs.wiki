@@ -1,5 +1,6 @@
 # Error pages
 * [Demonstrating an error.tsx component - granular page](https://github.com/monello/undemy-nextjs/commit/a3c8121a7719ca6c3ae61b804a2e1bffb59e9a56)
+* [with error param and some TS typing](https://github.com/monello/undemy-nextjs/commit/66fce19bd355f8fdd528ba2921311d3acb0d290c)
 
 # Loading pages
 * [Adding a loading page](https://github.com/monello/undemy-nextjs/commit/b39f7779ee412d987bd2015334e1dac61c85376f)
