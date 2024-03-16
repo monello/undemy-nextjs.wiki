@@ -1,3 +1,6 @@
+# Error pages
+* [Demonstrating an error.tsx component - granular page](https://github.com/monello/undemy-nextjs/commit/a3c8121a7719ca6c3ae61b804a2e1bffb59e9a56)
+
 # Loading pages
 * [Adding a loading page](https://github.com/monello/undemy-nextjs/commit/b39f7779ee412d987bd2015334e1dac61c85376f)
 * [Using `<Suspense/>` and streamed responses for granular loading state management](https://github.com/monello/undemy-nextjs/commit/e6a583c4ae80d7f4a4ea79948525591d4bc67141)
