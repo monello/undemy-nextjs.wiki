@@ -5,6 +5,7 @@
 - It goes in the root `app` folder to catch all not found accross the app.
 - It can also go into specific pages to have more granular control, but the course has not demo'd that yet.
 
+Example commits
 * [adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
 
 ## `error.tsx`
