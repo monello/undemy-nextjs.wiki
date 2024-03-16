@@ -21,3 +21,4 @@ Example Commit:
 
 # Dynamic Routing
 * https://nextjs.org/docs/app/building-your-application/routing/dynamic-routes
+* [Adding dynamic meal pages](https://github.com/monello/undemy-nextjs/commit/d575ed6f60fe066eb390a10f130a8b265053525a)
