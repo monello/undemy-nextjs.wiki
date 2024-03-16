@@ -1,5 +1,12 @@
 # My Notes
 
+## `not-found.tsx`
+- This is a custom 404 - Not found page.
+- It goes in the root `app` folder to catch all not found accross the app.
+- It can also go into specific pages to have more granular control, but the course has not demo'd that yet.
+
+* [adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
+
 ## `error.tsx`
 - This page will automatically load when there was an error in the page where this `error.tsx` is located.
 - When the page is located on the root page it will catch all errors in the app, this will however cover the enrite page, the granulare approach (as in the example commit below) will be more useful as only the part of the page that has the error will be covered by the error.
