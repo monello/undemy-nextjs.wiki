@@ -1,9 +1,10 @@
 # 404 Not found pages
-* [adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
+* [Adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
+* [Adding a granular not-found page for slug-page - meal-details](https://github.com/monello/undemy-nextjs/commit/3c7d973481051e02a32fa6d4a7b2d4a9e97b79ab)
 
 # Error pages
 * [Demonstrating an error.tsx component - granular page](https://github.com/monello/undemy-nextjs/commit/a3c8121a7719ca6c3ae61b804a2e1bffb59e9a56)
-* [with error param and some TS typing](https://github.com/monello/undemy-nextjs/commit/66fce19bd355f8fdd528ba2921311d3acb0d290c)
+* [With error param and some TS typing](https://github.com/monello/undemy-nextjs/commit/66fce19bd355f8fdd528ba2921311d3acb0d290c)
 
 # Loading pages
 * [Adding a loading page](https://github.com/monello/undemy-nextjs/commit/b39f7779ee412d987bd2015334e1dac61c85376f)
@@ -16,6 +17,7 @@
 * [Initialize database and prepare sql query](https://github.com/monello/undemy-nextjs/commit/69c570c06274dd122b655157bb7d36926e375435)
 * [Qury for all matching record via `.all()`](https://github.com/monello/undemy-nextjs/commit/69c570c06274dd122b655157bb7d36926e375435)
 * [Query for a specific record via `.get()`](https://github.com/monello/undemy-nextjs/commit/7913dd07f9daabfa6a442db0e7bbf2b20098101a)
+* [Handling a record-not-found elegantly](https://github.com/monello/undemy-nextjs/commit/3c7d973481051e02a32fa6d4a7b2d4a9e97b79ab)
 
 # React Server Rendered components vs Client Component
 * [React server-components vs client-components](https://github.com/monello/undemy-nextjs/commit/0e4f1bb0a57abb226f699e2590a4a0d575248012)
