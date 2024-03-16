@@ -1,28 +1,28 @@
-## React Server Rendered components vs Client Component
+# React Server Rendered components vs Client Component
 * [React server-components vs client-components](https://github.com/monello/undemy-nextjs/commit/0e4f1bb0a57abb226f699e2590a4a0d575248012)
 * [Use client components efficiently - lowest possible components only](https://github.com/monello/undemy-nextjs/commit/efb19055166a57e7f5df734efe1230c8044e0d37)
 
-## Optimized images
+# Optimized images
 * [Loading optimized images using the nextjs image component](https://github.com/monello/undemy-nextjs/commit/233ca281f8f1c2c49386956b3bdf92ef0409c602)
 * Resource: https://nextjs.org/docs/pages/api-reference/components/image#priority
 * [Rendering images of unknown dimensions](https://github.com/monello/undemy-nextjs/commit/d575ed6f60fe066eb390a10f130a8b265053525a)
 
-## Styling projects
+# Styling projects
 * [Styling using css modules](https://github.com/monello/undemy-nextjs/commit/bda06036433992f2b500cefce0b8c77ba1b38388)
 
-## File-system based routing
+# File-system based routing
 * [New route using folder an page.tsx](https://github.com/monello/undemy-nextjs/commit/95f54856af4990f257f9e7649efb69f34c73d2f0)
 * [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
 
-## Dynamic Routing, Slugs and Routing Parameters
+# Dynamic Routing, Slugs and Routing Parameters
 * [Dynamic routing](https://github.com/monello/undemy-nextjs/commit/988182d6ac4239ff2eb5da547f0411e0a5b8c841)
 * [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
 * [Adding dynamic meal pages](https://github.com/monello/undemy-nextjs/commit/d575ed6f60fe066eb390a10f130a8b265053525a)
 
-## Navigation
+# Navigation
 * [Using the `<Link />` component](https://github.com/monello/undemy-nextjs/commit/1e81a5102bf67e4d2a96cb3f87e7fdf2fd0a247b)
 * [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
 * [The usePathname() hook - style active nav links conditionally](https://github.com/monello/undemy-nextjs/commit/ba18f790ad5a71bc747b3466c98caf958a780118)
 
-## Layout management
+# Layout management
 * [Adding a custom component to the main layout](https://github.com/monello/undemy-nextjs/commit/7647366ec4cd4103e4fd2bb800c836d9cadc56ee)
