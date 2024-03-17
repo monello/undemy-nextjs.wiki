@@ -22,3 +22,4 @@
 * [Query for all matching records via `.all()`](https://github.com/monello/undemy-nextjs/commit/69c570c06274dd122b655157bb7d36926e375435)
 * [Query for a specific record via `.get()`](https://github.com/monello/undemy-nextjs/commit/7913dd07f9daabfa6a442db0e7bbf2b20098101a)
 * [Using server-actions to handle form-submissions (part 1)](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
+* [Storing server-actions in a separate file](https://github.com/monello/undemy-nextjs/commit/ff1b447d8d4a3a0923a2e1605fdbe895eb0e26f1)
