@@ -1,3 +1,9 @@
+# Form submissions
+* [Handle form-submissions (part 1)](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
+
+# Server actions
+* [Using server-actions to handle form-submissions](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
+
 # 404 Not found pages
 * [Adding a custom 404 not-found page](https://github.com/monello/undemy-nextjs/commit/de711184bbb80964618f4f8078ca5059e2426456)
 * [Adding a granular not-found page for slug-page - meal-details](https://github.com/monello/undemy-nextjs/commit/3c7d973481051e02a32fa6d4a7b2d4a9e97b79ab)
