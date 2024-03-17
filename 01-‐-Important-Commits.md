@@ -1,5 +1,6 @@
 # Form submissions
 * [Handle form-submissions (part 1)](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
+* [Extracting form-data from a form](https://github.com/monello/undemy-nextjs/commit/ff1b447d8d4a3a0923a2e1605fdbe895eb0e26f1)
 
 # Server actions
 * [Using server-actions to handle form-submissions](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
