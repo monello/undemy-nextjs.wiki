@@ -56,6 +56,7 @@
 * [Using the `<Link />` component](https://github.com/monello/undemy-nextjs/commit/1e81a5102bf67e4d2a96cb3f87e7fdf2fd0a247b)
 * [Normal route, Sub-route, Dynamic Route and Navigation](https://github.com/monello/undemy-nextjs/commit/832f736f8f85f51bc45679d6c3d37648a1de16d1)
 * [The usePathname() hook - style active nav links conditionally](https://github.com/monello/undemy-nextjs/commit/ba18f790ad5a71bc747b3466c98caf958a780118)
+* [Manual redirect via `next/navigation`](https://github.com/monello/undemy-nextjs/commit/c90bd185880995cf4c42d635fa0ed107cd81cee2)
 
 # Layout management
 * [Adding a custom component to the main layout](https://github.com/monello/undemy-nextjs/commit/7647366ec4cd4103e4fd2bb800c836d9cadc56ee)
