@@ -3,6 +3,7 @@
 * [Extracting form-data from a form](https://github.com/monello/undemy-nextjs/commit/ff1b447d8d4a3a0923a2e1605fdbe895eb0e26f1)
 * [Create a slug and sanitize some form-data](https://github.com/monello/undemy-nextjs/commit/3b6697c2a0705553235c1952716d1937c682041b)
 * [Storing data in the database](https://github.com/monello/undemy-nextjs/commit/8709992cb9ef11e9db834a70b6f431f22adbb218)
+* [Managing the form submission status (pending status) with the `useFormStatus()` hook](https://github.com/monello/undemy-nextjs/commit/e9f2d60512dc43070b29f8b4d92c6d58819fbaa0)
 
 # Server actions
 * [Using server-actions to handle form-submissions](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
@@ -33,6 +34,7 @@
 * [React server-components vs client-components](https://github.com/monello/undemy-nextjs/commit/0e4f1bb0a57abb226f699e2590a4a0d575248012)
 * [Use client components efficiently - lowest possible components only](https://github.com/monello/undemy-nextjs/commit/efb19055166a57e7f5df734efe1230c8044e0d37)
 * [Storing server-actions in a separate file](https://github.com/monello/undemy-nextjs/commit/ff1b447d8d4a3a0923a2e1605fdbe895eb0e26f1)
+* [Managing the form submission status (pending status) with the `useFormStatus()` hook](https://github.com/monello/undemy-nextjs/commit/e9f2d60512dc43070b29f8b4d92c6d58819fbaa0)
 
 # Optimized images
 * [Loading optimized images using the nextjs image component](https://github.com/monello/undemy-nextjs/commit/233ca281f8f1c2c49386956b3bdf92ef0409c602)
