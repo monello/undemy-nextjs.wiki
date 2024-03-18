@@ -4,6 +4,7 @@
 * [Create a slug and sanitize some form-data](https://github.com/monello/undemy-nextjs/commit/3b6697c2a0705553235c1952716d1937c682041b)
 * [Storing data in the database](https://github.com/monello/undemy-nextjs/commit/8709992cb9ef11e9db834a70b6f431f22adbb218)
 * [Managing the form submission status (pending status) with the `useFormStatus()` hook](https://github.com/monello/undemy-nextjs/commit/e9f2d60512dc43070b29f8b4d92c6d58819fbaa0)
+* [basic server-side data-validation - NB not ideal approach, but works for demo purposes](https://github.com/monello/undemy-nextjs/commit/dbf1af09b890f547ade51f5739c05e0fd6f8d209)
 
 # Server actions
 * [Using server-actions to handle form-submissions](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
