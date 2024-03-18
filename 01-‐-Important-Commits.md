@@ -2,6 +2,7 @@
 * [Handle form-submissions](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
 * [Extracting form-data from a form](https://github.com/monello/undemy-nextjs/commit/ff1b447d8d4a3a0923a2e1605fdbe895eb0e26f1)
 * [Create a slug and sanitize some form-data](https://github.com/monello/undemy-nextjs/commit/3b6697c2a0705553235c1952716d1937c682041b)
+* [Storing data in the database](https://github.com/monello/undemy-nextjs/commit/8709992cb9ef11e9db834a70b6f431f22adbb218)
 
 # Server actions
 * [Using server-actions to handle form-submissions](https://github.com/monello/undemy-nextjs/commit/4cf9fc6bbf1a8cf92f706d2f930313c95d6fe13b)
@@ -20,13 +21,13 @@
 * [Using `<Suspense/>` and streamed responses for granular loading state management](https://github.com/monello/undemy-nextjs/commit/e6a583c4ae80d7f4a4ea79948525591d4bc67141)
 
 # Database &amp; SQLite
-
 * [Setting up an SQLite database](https://github.com/monello/undemy-nextjs/commit/582598d15fbf851349db6be7e298377d531a897d)
 * [Make initdb more typescript ready](https://github.com/monello/undemy-nextjs/commit/67dc1f019b619674f65ee478fb7901606ed13f7c)
 * [Initialize database and prepare sql query](https://github.com/monello/undemy-nextjs/commit/69c570c06274dd122b655157bb7d36926e375435)
 * [Qury for all matching record via `.all()`](https://github.com/monello/undemy-nextjs/commit/69c570c06274dd122b655157bb7d36926e375435)
 * [Query for a specific record via `.get()`](https://github.com/monello/undemy-nextjs/commit/7913dd07f9daabfa6a442db0e7bbf2b20098101a)
 * [Handling a record-not-found elegantly](https://github.com/monello/undemy-nextjs/commit/3c7d973481051e02a32fa6d4a7b2d4a9e97b79ab)
+* [Insert data in the database](https://github.com/monello/undemy-nextjs/commit/8709992cb9ef11e9db834a70b6f431f22adbb218)
 
 # React Server Rendered components vs Client Component
 * [React server-components vs client-components](https://github.com/monello/undemy-nextjs/commit/0e4f1bb0a57abb226f699e2590a4a0d575248012)
@@ -37,6 +38,7 @@
 * [Loading optimized images using the nextjs image component](https://github.com/monello/undemy-nextjs/commit/233ca281f8f1c2c49386956b3bdf92ef0409c602)
 * Resource: https://nextjs.org/docs/pages/api-reference/components/image#priority
 * [Rendering images of unknown dimensions](https://github.com/monello/undemy-nextjs/commit/d575ed6f60fe066eb390a10f130a8b265053525a)
+* [Storing uploaded images to file system](https://github.com/monello/undemy-nextjs/commit/8709992cb9ef11e9db834a70b6f431f22adbb218)
 
 # Styling projects
 * [Styling using css modules](https://github.com/monello/undemy-nextjs/commit/bda06036433992f2b500cefce0b8c77ba1b38388)
